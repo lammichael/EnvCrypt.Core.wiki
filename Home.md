@@ -2,8 +2,8 @@ Demo using RSA and the EnvCrypt executable
 ===
 Generate your 2 RSA keys.
 
-    EnvCrypt.exe generatekey -a Rsa -d C:\envcryptdemo\keys -n prodkey
-    EnvCrypt.exe generatekey -a Rsa -d C:\envcryptdemo\keys -n devkey
+    EnvCrypt.exe generatekey -a Rsa -d C:\envcryptdemo\prod -n prodkey
+    EnvCrypt.exe generatekey -a Rsa -d C:\envcryptdemo\dev -n devkey
 
 Move the public keys to `C:\envcryptdemo\InGit` (these can be made available to your developers).
 
