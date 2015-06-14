@@ -1,4 +1,4 @@
-Demo using RSA and the EnvCrypt executable
+EnvCrypt Demo using RSA
 ===
 Generate your 2 RSA keys.
 
@@ -18,3 +18,5 @@ Using the demo program, you can see that you can decrypt production credentials 
 
     EnvCrypt.InteractiveDecrypt.exe C:\envcryptdemo\InGit\global.dat C:\envcryptdemo\dev\devkey.private.eckey
     EnvCrypt.InteractiveDecrypt.exe C:\envcryptdemo\InGit\global.dat C:\envcryptdemo\prod\prodkey.private.eckey
+
+Navigate to `C:\envcryptdemo\AuditLogs` and look at the logs EnvCrypt can produce.
