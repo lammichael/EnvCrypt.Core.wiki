@@ -6,14 +6,17 @@ Static factories have been created to make it easier for you to construct simple
 
 An example of creating a new AES key where the XML output is sent to the custom class `ToConsoleTextWriter`.
 
-```
+```csharp
 new GenerateRsaKeyBuilder()
-.WithKeyPersister(AsymmetricKeyFilePersisterFactory.GetRsaKeyPersister(new ToConsoleTextWriter()))
-                        .Build().Run(rsaKeyPersisterOpts);
+    .WithKeyPersister(AsymmetricKeyFilePersisterFactory.GetRsaKeyPersister(new ToConsoleTextWriter()))
+    .Build()
+    .Run(rsaKeyPersisterOpts);
 ```
 
 Alternatively the key can be saved to file, which is the default. The below shows how you can leave the creation of the `RsaKeyPersister` to the Builder.
 
-```
-new GenerateRsaKeyBuilder().Build().Run(rsaKeyPersisterOpts);
+```csharp
+new GenerateRsaKeyBuilder()
+    .Build()
+    .Run(rsaKeyPersisterOpts);
 ```
